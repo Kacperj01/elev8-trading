@@ -4,8 +4,8 @@
 const CONFIG = {
   supabaseUrl: "https://jkxcoebilwcqeeziqhwn.supabase.co",
   supabaseKey: "sb_publishable_K_X-lBQ1wsN86Bo4Ip8-Sg_OPIsLES6",
-  // Partner broker sign-up link. Leave empty until the partnership is confirmed; the button then shows "Broker partnership pending".
-  brokerUrl: "",
+  // Vantage partner sign-up link (public referral link).
+  brokerUrl: "https://vigco.co/la-com-inv/NE0GVhjP",
 };
 
 document.getElementById("yr").textContent = new Date().getFullYear();
@@ -14,7 +14,7 @@ document.getElementById("yr").textContent = new Date().getFullYear();
 const vb = document.getElementById("brokerBtn");
 if (vb && CONFIG.brokerUrl) {
   vb.href = CONFIG.brokerUrl; vb.target = "_blank"; vb.rel = "noopener sponsored";
-  vb.removeAttribute("aria-disabled"); vb.textContent = "Sign up with our partner broker";
+  vb.removeAttribute("aria-disabled"); vb.textContent = "Sign up with Vantage";
 } else if (vb) {
   vb.addEventListener("click", e => e.preventDefault());
 }
