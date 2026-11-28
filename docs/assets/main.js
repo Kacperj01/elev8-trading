@@ -58,3 +58,19 @@ if (form) {
     }
   });
 }
+
+// Trading Room post carousel.
+{ const tr = document.getElementById("rtrack");
+  if (tr) {
+    const slides = [...tr.children], dots = document.getElementById("rdots");
+    slides.forEach((_, i) => { const d = document.createElement("i"); dots.appendChild(d); });
+    const ds = [...dots.children];
+    const cur = () => Math.round(tr.scrollLeft / (slides[0].offsetWidth + 14));
+    const mark = () => { const c = Math.min(slides.length - 1, Math.max(0, cur())); ds.forEach((d, i) => d.classList.toggle("on", i === c)); tr.style.height = slides[c].offsetHeight + "px"; };
+    const go = i => tr.scrollTo({ left: slides[(i + slides.length) % slides.length].offsetLeft - tr.offsetLeft });
+    document.getElementById("rprev").addEventListener("click", () => go(cur() - 1));
+    document.getElementById("rnext").addEventListener("click", () => go(cur() + 1));
+    tr.addEventListener("scroll", () => requestAnimationFrame(mark), { passive: true });
+    mark(); addEventListener("load", mark); addEventListener("resize", mark);
+    tr.querySelectorAll("img").forEach(im => { if (!im.complete) im.addEventListener("load", mark); });
+  } }
