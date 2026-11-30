@@ -139,21 +139,12 @@ footer .r div{display:flex;flex-wrap:wrap;gap:14px 22px;font:600 12px JBM;letter
 @media(max-width:980px){.hg,.proof{grid-template-columns:1fr}.ways{grid-template-columns:1fr 1fr}.sec>.wrap{grid-template-columns:1fr;gap:18px}.nav nav{display:none}}
 @media(max-width:640px){.sec{padding:76px 0}.ways,.shots,.fit,.stats{grid-template-columns:1fr 1fr}.ways,.fit{grid-template-columns:1fr}.m{grid-template-columns:1fr}.m .ph{aspect-ratio:16/11}.rv{columns:1}
 .stats div:nth-child(3){padding-left:0;border-left:0}.stats div{border-top:1px solid var(--line)}.card{transform:none}.w{min-height:0}.w .btn{margin-top:22px}.m dl{grid-template-columns:100px 1fr}.hero{padding-top:56px}.ctas .tl{margin:6px 0 0}}
-html{scroll-behavior:smooth;scroll-padding-top:80px}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-.mb{display:none;flex:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.04);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}.mb i{display:block;width:18px;height:2px;border-radius:2px;background:var(--text);transition:.2s}
-.mb[aria-expanded="true"] i:nth-child(1){transform:translateY(7px) rotate(45deg)}.mb[aria-expanded="true"] i:nth-child(2){opacity:0}.mb[aria-expanded="true"] i:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
-.mm{border-top:1px solid var(--line);padding:8px max(16px,env(safe-area-inset-left,0px)) 16px;background:rgba(7,8,10,.96)}.mm a{display:block;padding:14px 4px;border-bottom:1px solid var(--line);font:600 13px JBM;letter-spacing:.14em;text-transform:uppercase;color:var(--t2)}.mm a:last-child{border:0;color:var(--lime)}
-a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
-@media(max-width:980px){.mb{display:flex}}
-@media(min-width:981px){.mm{display:none!important}}
-@media(max-width:420px){.nav .wrap{gap:12px}.nav .btn{padding:10px 14px;font-size:13px}}
 </style></head><body id="top">
 
 <header class="nav"><div class="wrap">
 <a class="lg" href="#top"><svg viewBox="0 0 44 28"><circle cx="14" cy="14" r="12" fill="none" stroke="#f2f4f0" stroke-width="3"/><circle cx="30" cy="14" r="12" fill="none" stroke="#c6ff3d" stroke-width="3"/><path d="M22 4.6a12 12 0 0 1 0 18.8a12 12 0 0 1 0-18.8z" fill="#c6ff3d"/></svg>SYNC</a>
 <nav><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a></nav><span class="sp"></span>
-<a class="btn p" href="https://discord.gg/wYvXZ4xwF" target="_blank" rel="noopener">Join free →</a><button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mm"><i></i><i></i><i></i></button></div>
-<div class="mm" id="mm" hidden><a href="#ways">Ways in</a><a href="#proof">Proof</a><a href="#duo">The duo</a><a href="#fit">Is it for you</a><a href="#faq">FAQ</a><a href="https://elev8trading.app/#apply" target="_blank" rel="noopener">Apply for mentorship</a></div></header>
+<a class="btn p" href="https://discord.gg/wYvXZ4xwF" target="_blank" rel="noopener">Join free →</a></div></header>
 
 <section class="hero"><div class="wrap">
 <div class="hg simple"><div>
@@ -247,12 +238,5 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var
 <p><b>Results.</b> Figures shown are based on trades posted in the Discord, taken as called. Past results don't guarantee future results.</p>
 <p><b>Not affiliated</b> with any prop firm. ELEV8 is a Vantage partner and earns a commission from accounts opened through its link. Second partner to be announced.</p></div></div></footer>
 
-<script>
-(function(){var b=document.getElementById('mb'),m=document.getElementById('mm');
-function set(o){m.hidden=!o;b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Close menu':'Open menu')}
-b.addEventListener('click',function(){set(m.hidden)});
-m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
-document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)});})();
-</script>
 <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "a91671da31354831ba3f785c05c27e41"}'></script>
 </body></html>
