@@ -84,6 +84,7 @@ section{padding:120px 0}
 .bar{height:6px;border-radius:6px;background:#1c2d47;margin-top:24px;overflow:hidden}.bar i{display:block;height:100%;background:var(--grad);border-radius:6px}
 /* apply form */
 .apply{display:grid;grid-template-columns:.9fr 1.1fr;gap:60px;align-items:start}
+[hidden]{display:none!important}
 .form{padding:34px;border-radius:28px;background:var(--card);border:1px solid var(--line);display:grid;gap:18px}
 .form label{display:grid;gap:8px;font-size:14px;font-weight:600;color:var(--t2)}
 .form input[type=text],.form input[type=email],.form textarea{width:100%;padding:14px 16px;border-radius:14px;background:#0a1626;border:1px solid var(--line);font-size:16px;color:var(--text)}

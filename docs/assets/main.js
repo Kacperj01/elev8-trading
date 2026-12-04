@@ -51,7 +51,8 @@ if (form) {
         throw new Error("Something went wrong sending your application. Please try again, or message us on Instagram.");
       }
       form.hidden = true;
-      const d = document.getElementById("applyDone"); d.hidden = false; d.focus();
+      const d = document.getElementById("applyDone"); d.hidden = false;
+      d.focus({ preventScroll: true }); d.scrollIntoView({ behavior: "smooth", block: "center" });
     } catch (x) {
       show(x.message && !/fetch/i.test(x.message) ? x.message : "Couldn't connect. Check your internet and try again.");
       btn.disabled = false; btn.textContent = "Send application";
