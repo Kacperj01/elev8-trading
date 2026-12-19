@@ -180,3 +180,11 @@ footer{border-top:1px solid var(--line);padding:56px 0 calc(60px + env(safe-area
 .vals .wrap>div{border-left:0;border-top:1px solid var(--line);padding:26px 0}.vals .wrap>div:first-child{border-top:0}
 .start:before{display:none}.facts{grid-template-columns:1fr}.of{padding:26px}.ctab{padding:64px 22px}.form{padding:24px}.form .two{grid-template-columns:1fr}.tg{margin:0}.feat{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+.of .pz{display:flex;align-items:baseline;gap:8px;margin:2px 0 12px}
+.of .pz b{font-size:34px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.of .pz span{color:var(--mu);font-size:15px}
+.of .pz s{color:var(--mu);font-size:16px;margin-left:4px}
+.of.prem{background:radial-gradient(80% 70% at 100% 0%,rgba(232,184,74,.16),transparent 70%),var(--card);border-color:rgba(232,184,74,.35)}
+.of.prem .badge.pr{background:rgba(232,184,74,.12);color:#f2c94c;border-color:rgba(232,184,74,.45)}
+.of.prem .lnk{color:#f2c94c}.of.prem .lnk:hover{color:#fff1b8}
